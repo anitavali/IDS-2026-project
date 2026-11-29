@@ -1,8 +1,9 @@
 # IDS-2026-project
-
 Uberi ja Lyfti sõiduhindade ennustamine
 
+
 Autorid: Anita Väli, Jan Tristan Moorlat
+
 
 Projekti eesmärgiks on luua Uberi ja Lyfti sõiduhindade ennustamise mudel. Väljamõeldud ettevõtte, mis plaanib hakata konkureerima Uberi ja Lyftiga on küsinud meilt abi, et me aitaks luua mudeli, mis ennustab nende hindasid. Konkurentide hindade ennustamine aitab väljamõeldud ettevõttel teha paremaid hinnastamisotsuseid, et saada mingisugune konkurentsieelis turul.
 
@@ -16,6 +17,7 @@ rideshare_kaggle.csv on algne puhastamata andmestik
 puhas_andmestik.csv on meie poolt puhastatud andmestik
 
 IDS_projekt.ipynb on projekti põhifail, mis sisaldab andmete puhastamist, analüüsi ja modelleerimist.
+
 
 Analüüsi kordamiseks:
 1. Lae alla projekti põhifail ja esialgne andmestik Kaggleist.
