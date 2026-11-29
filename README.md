@@ -12,7 +12,9 @@ https://www.kaggle.com/datasets/brllrb/uber-and-lyft-dataset-boston-ma/data
 
 
 rideshare_kaggle.csv on algne puhastamata andmestik
+
 puhas_andmestik.csv on meie poolt puhastatud andmestik
+
 IDS_projekt.ipynb on projekti põhifail, mis sisaldab andmete puhastamist, analüüsi ja modelleerimist.
 
 Analüüsi kordamiseks:
